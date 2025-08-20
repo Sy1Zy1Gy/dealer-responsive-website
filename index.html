@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"
+    />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Custom Scripts -->
+    <script src="js/main.js" defer></script>
+
+    <title>Dealer Responsive Website</title>
+  </head>
+
+  <body class="position-relative">
+    <!-- Desktop header with logo, contact info, and action buttons -->
+    <header class="header-top bg-white border-bottom w-100">
+      <div class="container-fluid py-3">
+        <div class="row align-items-center gx-0">
+          <!-- Logo section -->
+          <div class="col-md-6 d-flex align-items-center">
+            <img
+              src="./assets/logo.png"
+              alt="Dealer Logo"
+              height="40"
+              class="me-2"
+            />
+            <span class="fw-bold fs-5"></span>
+          </div>
+
+          <!-- Contact and actions section -->
+          <div class="col-md-6">
+            <!-- Contact information -->
+            <div class="d-flex justify-content-between border-bottom pb-2 mb-2">
+              <a
+                href="https://maps.app.goo.gl/RujcRHZ6ML7oh2m57"
+                class="location-link ms-auto border-end pe-3 text-muted small d-flex align-items-center justify-content-end"
+              >
+                <i class="fas fa-map-marker-alt me-2 text-black"></i>
+                17979 NE Glisan St, Portland, OR 97230
+              </a>
+              <a
+                href="#"
+                class="phone-link ps-3 small fw-bold text-danger d-flex align-items-center"
+              >
+                <i class="fas fa-phone-alt me-2"></i>503.000.0000
+              </a>
+            </div>
+
+            <!-- Social media and action buttons -->
+            <div
+              class="d-flex align-items-center justify-content-end flex-wrap gap-3"
+            >
+              <div class="social-media-links">
+                <a href="#" class="text-dark me-2"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a href="#" class="text-dark me-2"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="#" class="text-dark me-2"
+                  ><i class="fab fa-youtube"></i
+                ></a>
+              </div>
+              <a href="#" class="events-btn-link btn btn-sm btn-primary">
+                <img
+                  src="assets/events.png"
+                  alt="Events Icon"
+                  style="height: 1rem"
+                />
+                EVENTS
+              </a>
+              <a
+                href="#"
+                class="value-trade-link d-inline-flex align-items-center gap-2 fw-bold p-0 border-0 bg-transparent"
+              >
+                <img
+                  src="assets/trade.png"
+                  alt="Trade Icon"
+                  style="height: 1rem"
+                />
+                VALUE YOUR TRADE
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile navigation header with hamburger menu and quick action icons -->
+    <nav
+      class="mobile-header navbar-light d-flex d-md-none justify-content-between align-items-center px-3 py-2"
+    >
+      <button
+        class="navbar-toggler text-dark p-0"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#mobileNav"
+        aria-controls="mobileNav"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <a href="#" class="navbar-brand mx-auto">
+        <img
+          src="./assets/logo.png"
+          alt="Dealer Logo"
+          height="30"
+        />
+      </a>
+      <div class="d-flex align-items-center">
+        <a href="#" class="text-dark me-3"
+          ><i class="fas fa-map-marker-alt"></i
+        ></a>
+        <a href="#" class="text-dark me-3"><i class="fas fa-phone-alt"></i></a>
+        <a href="#" class="text-dark"><i class="fas fa-search"></i></a>
+      </div>
+    </nav>
+
+    <!-- Mobile navigation offcanvas menu -->
+    <div
+      class="offcanvas offcanvas-start"
+      tabindex="-1"
+      id="mobileNav"
+      aria-labelledby="mobileNavLabel"
+    >
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="mobileNavLabel">Menu</h5>
+        <button
+          type="button"
+          class="btn-close text-reset"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-end">
+        <ul class="navbar-nav">
+          <li class="nav-item highlight-red">
+            <a class="nav-link" href="#amazing">Amazing Deals</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#motorcycles">Motorcycles</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#service">Service</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#parts">Parts</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#financing">Financing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Hero section with background image, navigation, and search functionality -->
+    <section
+      class="hero-section position-relative overflow-hidden d-flex align-items-center justify-content-center py-5 text-white"
+      style="font-family: 'Work Sans', sans-serif"
+    >
+      <!-- Main navigation bar -->
+      <nav
+        class="navbar navbar-expand-lg custom-navbar position-absolute top-0 start-0 w-100"
+      >
+        <div class="container">
+          <button
+            class="navbar-toggler text-white"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav align-items-center">
+              <li class="nav-item px-3">
+                <a class="nav-link text-white hover-slide" href="#"
+                  ><i class="fas fa-home"></i
+                ></a>
+              </li>
+              <li class="nav-item px-3 border-start border-white highlight-red">
+                <a class="nav-link hover-slide" href="#amazing"
+                  >Amazing Deals</a
+                >
+              </li>
+              <!-- Navigation items with dropdown menus -->
+              <li class="nav-item dropdown px-3 border-start border-white">
+                <a class="nav-link text-white hover-slide" href="#motorcycles"
+                  >Motorcycles</a
+                >
+                <ul class="dropdown-menu text-start">
+                  <li>
+                    <a class="dropdown-item hover-slide" href="#"
+                      >Motorcycle Option 1</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item hover-slide" href="#"
+                      >Motorcycle Option 2</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown px-3 border-start border-white">
+                <a class="nav-link text-white hover-slide" href="#service"
+                  >Service</a
+                >
+                <ul class="dropdown-menu text-start">
+                  <li>
+                    <a class="dropdown-item hover-slide" href="#"
+                      >Service Option 1</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item hover-slide" href="#"
+                      >Service Option 2</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown px-3 border-start border-white">
+                <a class="nav-link text-white hover-slide" href="#parts"
+                  >Parts</a
+                >
+                <ul class="dropdown-menu text-start">
+                  <li>
+                    <a class="dropdown-item hover-slide" href="#"
+                      >Parts Option 1</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item hover-slide" href="#"
+                      >Parts Option 2</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown px-3 border-start border-white">
+                <a class="nav-link text-white hover-slide" href="#financing"
+                  >Financing</a
+                >
+                <ul class="dropdown-menu text-start">
+                  <li>
+                    <a class="dropdown-item hover-slide" href="#"
+                      >Financing Option 1</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item hover-slide" href="#"
+                      >Financing Option 2</a
+                    >
+                  </li>
+                </ul>
+              </li>
+              <li
+                class="nav-item dropdown px-3 border-start border-white border-end"
+              >
+                <a class="nav-link text-white hover-slide" href="#about"
+                  >About Us</a
+                >
+                <ul class="dropdown-menu text-start">
+                  <li>
+                    <a class="dropdown-item hover-slide" href="#">Our Story</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item hover-slide" href="#">Team</a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Hero content -->
+      <div
+        class="hero-content container text-center d-flex flex-column align-items-center justify-content-center w-100 px-3 pt-5 pb-4 mx-auto"
+      >
+        <h1 class="welcome-heading">Welcome to Triumph of Anytown</h1>
+        <p class="lead mb-4">LIVE THE PASSION. TAKE THE RIDE.</p>
+
+        <!-- Search form and action buttons -->
+        <div
+          class="hero-form d-flex flex-column-reverse flex-md-column mx-auto w-100"
+        >
+          <div class="search-wrapper mb-3 position-relative w-100">
+            <i
+              class="fas fa-search search-icon position-absolute top-50 translate-middle-y pointer-events-none text-secondary fs-6"
+            ></i>
+            <input
+              type="text"
+              class="form-control search-input w-100"
+              placeholder="SEARCH RIDES"
+              aria-label="Search Rides"
+            />
+          </div>
+          <div class="hero-buttons d-flex flex-wrap gap-2 custom-gap">
+            <button class="highlight-red btn text-uppercase">Shop New</button>
+            <button class="btn text-uppercase">Shop Pre‑Owned</button>
+            <button class="btn text-uppercase">Specials</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Mobile video section visible only on mobile devices -->
+    <section class="video-section d-block d-md-none m-0 p-0">
+      <div class="ratio ratio-16x9">
+        <iframe
+          src="https://www.youtube.com/embed/87ZyooOz9u8?autoplay=1&loop=1&mute=1&playlist=87ZyooOz9u8"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        >
+        </iframe>
+      </div>
+    </section>
+
+    <!-- Motorcycle categories grid with shop links -->
+    <section
+      class="featured-motorcycles py-5 bg-white text-center motor-section"
+    >
+      <div class="container">
+        <div class="row g-4 row-cols-2 row-cols-md-3 row-cols-lg-6">
+          <!-- Motorcycle category items -->
+          <div class="col d-flex flex-column align-items-center">
+            <img
+              src="assets/adventure.png"
+              class="img-fluid mb-2"
+              alt="Adventure"
+              loading="lazy"
+            />
+            <h6 class="fw-bold">ADVENTURE</h6>
+            <a href="#" class="shop-link">SHOP NOW</a>
+          </div>
+          <div class="col d-flex flex-column align-items-center">
+            <img
+              src="assets/classics.png"
+              class="img-fluid mb-2"
+              alt="Modern Classics"
+              loading="lazy"
+            />
+            <h6 class="fw-bold">MODERN CLASSICS</h6>
+            <a href="#" class="shop-link">SHOP NOW</a>
+          </div>
+          <div class="col d-flex flex-column align-items-center">
+            <img
+              src="assets/motocross.png"
+              class="img-fluid mb-2"
+              alt="Motocross"
+              loading="lazy"
+            />
+            <h6 class="fw-bold">MOTOCROSS</h6>
+            <a href="#" class="shop-link">SHOP NOW</a>
+          </div>
+          <div class="col d-flex flex-column align-items-center">
+            <img
+              src="assets/roadsters.png"
+              class="img-fluid mb-2"
+              alt="Roadsters"
+              loading="lazy"
+            />
+            <h6 class="fw-bold">ROADSTERS</h6>
+            <a href="#" class="shop-link">SHOP NOW</a>
+          </div>
+          <div class="col d-flex flex-column align-items-center">
+            <img
+              src="assets/rocket.png"
+              class="img-fluid mb-2"
+              alt="Rocket 3"
+              loading="lazy"
+            />
+            <h6 class="fw-bold">ROCKET 3</h6>
+            <a href="#" class="shop-link">SHOP NOW</a>
+          </div>
+          <div class="col d-flex flex-column align-items-center">
+            <img src="assets/Sport.png" class="img-fluid mb-2" alt="Sport" loading="lazy" />
+            <h6 class="fw-bold">SPORT</h6>
+            <a href="#" class="shop-link">SHOP NOW</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic promotional image section -->
+    <section class="dynamic-image-section">
+      <img
+        src="assets/frame.png"
+        alt="Dynamic Image"
+        class="img-fluid w-100"
+        style="height: 50vh; object-fit: cover"
+        loading="lazy"
+      />
+    </section>
+
+    <!-- Promotions section with background image and call-to-action links -->
+    <section class="position-relative promotion-section overflow-hidden">
+      <div class="panorama-bg"></div>
+      <div class="container position-relative">
+        <div class="row g-0 g-md-5">
+          <div class="col-md-6 d-flex align-items-center promotion-content">
+            <div>
+              <h3 class="fw-bold mb-4">
+                VIEW CURRENT PROMOTIONS AND EVENTS
+                <hr />
+              </h3>
+              <div
+                class="mt-4 d-flex flex-column flex-sm-row align-items-center"
+              >
+                <a href="#" class="promotion-link mb-3 mb-sm-0 me-sm-4"
+                  >PROMOTIONS</a
+                >
+                <a href="#" class="promotion-link">EVENTS</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 d-none d-md-block">
+            <img
+              src="assets/promo.png"
+              class="img-fluid w-100 h-100 object-fit-cover"
+              alt="Promotions and Events"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Test ride and parts section with action buttons -->
+    <section class="test-parts-section text-white">
+      <div class="container-fluid px-0">
+        <div class="row g-0 text-center">
+          <button
+            class="col-md-6 test-ride-btn d-flex justify-content-center align-items-center py-5 text-white border-0"
+            href="#test-ride"
+          >
+            <div>
+              <h4 class="fw-bold text-white">
+                Test Ride <i class="fa-solid fa-motorcycle ms-2"></i>
+              </h4>
+            </div>
+          </button>
+          <button
+            class="col-md-6 parts-accessories-btn d-flex justify-content-center align-items-center py-5 text-white border-0"
+            href="#parts-accessories"
+          >
+            <div>
+              <h4 class="fw-bold text-white">
+                Parts & Accessories <i class="fa-solid fa-gears ms-2"></i>
+              </h4>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured vehicles carousel slider -->
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">FEATURED VEHICLES</h2>
+        </div>
+        <!-- Vehicle grid for desktop -->
+        <div class="d-none d-md-block">
+          <div class="row">
+            <!-- Vehicle cards -->
+            <div class="col-md-3">
+              <div class="vehicle-card text-center">
+                <img
+                  src="assets/bike1.png"
+                  class="img-fluid mb-3"
+                  alt="Used 2018 Triumph STREET TRIPLE R"
+                  loading="lazy"
+                />
+                <p class="small text-muted mb-1">
+                  <strong>Used 2018 Triumph STREET TRIPLE R</strong>
+                </p>
+                <p class="mb-1">Price: $6,895</p>
+                <p class="mb-3">Stock#: TCR297B</p>
+                <a href="#" class="btn btn-view-details"
+                  ><i class="fas fa-info-circle"></i> View Details</a
+                >
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="vehicle-card text-center">
+                <img
+                  src="assets/bike2.png"
+                  class="img-fluid mb-3"
+                  alt="New 2024 Triumph STREET TRIPLE R"
+                  loading="lazy"
+                />
+                <p class="small text-muted mb-1">
+                  <strong>New 2024 Triumph STREET TRIPLE R</strong>
+                </p>
+                <p class="mb-1">Price: $9,445</p>
+                <p class="mb-3">Stock#: TCR271</p>
+                <a href="#" class="btn btn-view-details"
+                  ><i class="fas fa-info-circle"></i> View Details</a
+                >
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="vehicle-card text-center">
+                <img
+                  src="assets/bike3.png"
+                  class="img-fluid mb-3"
+                  alt="New 2024 Triumph STREET TRIPLE R"
+                  loading="lazy"
+                />
+                <p class="small text-muted mb-1">
+                  <strong>New 2024 Triumph STREET TRIPLE R</strong>
+                </p>
+                <p class="mb-1">Price: $8,695</p>
+                <p class="mb-3">Stock#: TCR270</p>
+                <a href="#" class="btn btn-view-details"
+                  ><i class="fas fa-info-circle"></i> View Details</a
+                >
+              </div>
+            </div>
+            <div class="col-md-3">
+              <div class="vehicle-card text-center">
+                <img
+                  src="assets/bike4.png"
+                  class="img-fluid mb-3"
+                  alt="New 2024 Triumph STREET TRIPLE R"
+                  loading="lazy"
+                />
+                <p class="small text-muted mb-1">
+                  <strong>New 2024 Triumph STREET TRIPLE R</strong>
+                </p>
+                <p class="mb-1">Price: $9,695</p>
+                <p class="mb-3">Stock#: TCR277</p>
+                <a href="#" class="btn btn-view-details"
+                  ><i class="fas fa-info-circle"></i> View Details</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vehicle carousel for mobile/tablet -->
+        <div class="d-md-none">
+          <div
+            id="vehiclesCarousel"
+            class="carousel slide"
+            data-bs-ride="carousel"
+          >
+            <!-- Carousel indicators -->
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#vehiclesCarousel"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#vehiclesCarousel"
+                data-bs-slide-to="1"
+                aria-label="Slide 2"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#vehiclesCarousel"
+                data-bs-slide-to="2"
+                aria-label="Slide 3"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#vehiclesCarousel"
+                data-bs-slide-to="3"
+                aria-label="Slide 4"
+              ></button>
+            </div>
+
+            <!-- Carousel inner content -->
+            <div class="carousel-inner">
+              <!-- First vehicle slide -->
+              <div class="carousel-item active">
+                <div class="vehicle-slide text-center">
+                  <img
+                    src="assets/bike1.png"
+                    class="img-fluid mb-3"
+                    alt="Used 2018 Triumph STREET TRIPLE R"
+                    loading="lazy"
+                  />
+                  <p class="small text-muted mb-1">
+                    Used 2018 Triumph<br />STREET TRIPLE R
+                  </p>
+                  <p class="mb-1">Price: <strong>$6,895</strong></p>
+                  <p class="mb-3">Stock#: <strong>TCR297B</strong></p>
+                  <a href="#" class="btn btn-view-details"
+                    ><i class="fas fa-info-circle"></i> View Details</a
+                  >
+                </div>
+              </div>
+
+              <!-- Second vehicle slide -->
+              <div class="carousel-item">
+                <div class="vehicle-slide text-center">
+                  <img
+                    src="assets/bike2.png"
+                    class="img-fluid mb-3"
+                    alt="New 2024 Triumph STREET TRIPLE R"
+                    loading="lazy"
+                  />
+                  <p class="small text-muted mb-1">
+                    New 2024 Triumph<br />STREET TRIPLE R
+                  </p>
+                  <p class="mb-1">Price: <strong>$9,445</strong></p>
+                  <p class="mb-3">Stock#: <strong>TCR271</strong></p>
+                  <a href="#" class="btn btn-view-details"
+                    ><i class="fas fa-info-circle"></i> View Details</a
+                  >
+                </div>
+              </div>
+
+              <!-- Third vehicle slide -->
+              <div class="carousel-item">
+                <div class="vehicle-slide text-center">
+                  <img
+                    src="assets/bike3.png"
+                    class="img-fluid mb-3"
+                    alt="New 2024 Triumph STREET TRIPLE R"
+                    loading="lazy"
+                  />
+                  <p class="small text-muted mb-1">
+                    New 2024 Triumph<br />STREET TRIPLE R
+                  </p>
+                  <p class="mb-1">Price: <strong>$8,695</strong></p>
+                  <p class="mb-3">Stock#: <strong>TCR270</strong></p>
+                  <a href="#" class="btn btn-view-details"
+                    ><i class="fas fa-info-circle"></i> View Details</a
+                  >
+                </div>
+              </div>
+
+              <!-- Fourth vehicle slide -->
+              <div class="carousel-item">
+                <div class="vehicle-slide text-center">
+                  <img
+                    src="assets/bike4.png"
+                    class="img-fluid mb-3"
+                    alt="New 2024 Triumph STREET TRIPLE R"
+                    loading="lazy"
+                  />
+                  <p class="small text-muted mb-1">
+                    New 2024 Triumph<br />STREET TRIPLE R
+                  </p>
+                  <p class="mb-1">Price: <strong>$9,695</strong></p>
+                  <p class="mb-3">Stock#: <strong>TCR277</strong></p>
+                  <a href="#" class="btn btn-view-details"
+                    ><i class="fas fa-info-circle"></i> View Details</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Carousel controls -->
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#vehiclesCarousel"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#vehiclesCarousel"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team section with staff photo carousel -->
+    <section class="py-5 meet-team-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 mb-4 mb-md-0 team-intro">
+            <h2 class="fw-bold text-white">Meet Our Team</h2>
+            <a href="#" class="btn btn-outline-light text-uppercase"
+              >Meet Our Staff</a
+            >
+          </div>
+          <div class="col-md-6">
+            <div class="team-slider">
+              <!-- Team member icons -->
+              <div class="team-slide">
+                <div
+                  class="team-icon d-flex align-items-center justify-content-center"
+                >
+                  <i class="fas fa-user"></i>
+                </div>
+              </div>
+              <div class="team-slide">
+                <div
+                  class="team-icon d-flex align-items-center justify-content-center"
+                >
+                  <i class="fas fa-user"></i>
+                </div>
+              </div>
+              <div class="team-slide">
+                <div
+                  class="team-icon d-flex align-items-center justify-content-center"
+                >
+                  <i class="fas fa-user"></i>
+                </div>
+              </div>
+              <div class="team-slide">
+                <div
+                  class="team-icon d-flex align-items-center justify-content-center"
+                >
+                  <i class="fas fa-user"></i>
+                </div>
+              </div>
+              <div class="team-slide">
+                <div
+                  class="team-icon d-flex align-items-center justify-content-center"
+                >
+                  <i class="fas fa-user"></i>
+                </div>
+              </div>
+              <div class="team-slide">
+                <div
+                  class="team-icon d-flex align-items-center justify-content-center"
+                >
+                  <i class="fas fa-user"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About sections with different background images -->
+    <!-- About section upper -->
+    <section
+      class="about-section about-upper position-relative text-white py-5"
+    >
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-12 text-center text-md-end team-intro">
+            <i class="fa-solid fa-image fa-2x"></i>
+            <span class="logo-text fs-3"
+              >DEALER LOGO
+              <hr
+            /></span>
+            <h2 class="fw-bold text-uppercase">Triumph of anytown</h2>
+            <p class="mb-5">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+              reprehenderit in voluptate velit esse cillum dolore eu fugiat
+              nulla pariatur. Excepteur sint occaecat cupidatat non proident,
+              sunt in culpa qui officia deserunt mollit anim id est laborum.
+              Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.
+              Nullam varius, turpis et commodo pharetra, est eros bibendum elit,
+              nec luctus magna felis sollicitudin mauris. Integer in mauris eu
+              nibh euismod gravida. Duis ac tellus et risus vulputate vehicula.
+              Donec lobortis risus a elit. Etiam tempor. Ut ullamcorper, ligula
+              eu tempor congue, eros est euismod turpis, id tincidunt sapien
+              risus a quam. Maecenas fermentum consequat mi. Donec fermentum.
+              Pellentesque malesuada nulla a mi. Duis sapien sem, aliquet nec,
+              commodo eget, consequat quis, neque. Aliquam faucibus, elit ut
+              dictum
+            </p>
+            <a href="#" class="team-intro-link">OUR STORY</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About section lower -->
+    <section
+      class="about-section about-lower position-relative text-white py-5"
+    >
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-12 text-center text-md-start team-intro">
+            <i class="fa-solid fa-image fa-2x"></i>
+            <span class="logo-text fs-3"
+              >DEALER LOGO
+              <hr
+            /></span>
+            <h2 class="fw-bold">The Story</h2>
+            <p class="mb-5">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam, quis nostrud exercitation ullamco laboris
+              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+              reprehenderit in voluptate velit esse cillum dolore eu fugiat
+              nulla pariatur. Excepteur sint occaecat cupidatat non proident,
+              sunt in culpa qui officia
+            </p>
+            <a href="#" class="team-intro-link">LOCATIONS</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Maps showing dealership location -->
+    <div class="map-responsive overflow-hidden position-relative">
+      <!-- Map info overlay -->
+      <div
+        class="map-info position-absolute start-0 top-0 m-3 bg-white p-3 rounded shadow-sm"
+        style="z-index: 1; max-width: 300px"
+      >
+        <h5 class="fw-bold mb-2">Triumph Columbia River</h5>
+        <p class="mb-2">
+          17979 NE Glisan St, Portland, OR 97230, United States
+        </p>
+        <div class="d-flex align-items-center mb-2">
+          <div class="text-warning me-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <span class="small text-muted">(50 reviews)</span>
+        </div>
+        <a
+          href="https://maps.google.com/maps/dir//Triumph+Columbia+River+17979+NE+Glisan+St+Portland,+OR+97230"
+          class="btn btn-sm btn-primary"
+          target="_blank"
+        >
+          <i class="fas fa-directions me-1"></i> Get Directions
+        </a>
+      </div>
+
+      <!-- Google Maps iframe -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2794.346323055835!2d-122.49221108444482!3d45.526755479101894!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5495a0c1835c396b%3A0x6c18d134cbf4419b!2sTriumph%20Columbia%20River!5e0!3m2!1sen!2sus!4v1689938107123!5m2!1sen!2sus"
+        width="100%"
+        height="100%"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        class="position-absolute top-0 left-0 border-0"
+      >
+      </iframe>
+    </div>
+
+    <!-- Featured customer reviews carousel -->
+    <section class="featured-review py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">FEATURED REVIEWS</h2>
+        </div>
+        <div class="reviews-slider">
+          <!-- Review 1 -->
+          <div class="review-item">
+            <div class="bg-white p-4 rounded shadow-sm h-100 position-relative">
+              <div class="d-flex align-items-center mb-2">
+                <div
+                  class="avatar bg-primary text-white fw-bold me-3 d-flex align-items-center justify-content-center"
+                  style="width: 32px; height: 32px; border-radius: 50%"
+                >
+                  S
+                </div>
+                <div>
+                  <h6 class="mb-0 fw-bold">Scott Hoofnagle</h6>
+                  <small class="text-muted">2024-10-02</small>
+                </div>
+                <img
+                  src="assets/Google.png"
+                  class="ms-auto"
+                  width="20"
+                  alt="Google"
+                  loading="lazy"
+                />
+              </div>
+              <div class="text-warning mb-2">★★★★★</div>
+              <p class="text-muted small">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam,
+              </p>
+              <a href="#" class="small">Read more</a>
+            </div>
+          </div>
+          <!-- Review 2 -->
+          <div class="review-item">
+            <div class="bg-white p-4 rounded shadow-sm h-100 position-relative">
+              <div class="d-flex align-items-center mb-2">
+                <div
+                  class="avatar bg-secondary text-white fw-bold me-3 d-flex align-items-center justify-content-center"
+                  style="width: 32px; height: 32px; border-radius: 50%"
+                >
+                  A
+                </div>
+                <div>
+                  <h6 class="mb-0 fw-bold">Anthony M</h6>
+                  <small class="text-muted">2024-10-01</small>
+                </div>
+                <img
+                  src="assets/Google.png"
+                  class="ms-auto"
+                  width="20"
+                  alt="Google"
+                  loading="lazy"
+                />
+              </div>
+              <div class="text-warning mb-2">★★★★★</div>
+              <p class="text-muted small">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam,
+              </p>
+              <a href="#" class="small">Read more</a>
+            </div>
+          </div>
+          <!-- Review 3 -->
+          <div class="review-item">
+            <div class="bg-white p-4 rounded shadow-sm h-100 position-relative">
+              <div class="d-flex align-items-center mb-2">
+                <div
+                  class="avatar bg-info text-white fw-bold me-3 d-flex align-items-center justify-content-center"
+                  style="width: 32px; height: 32px; border-radius: 50%"
+                >
+                  J
+                </div>
+                <div>
+                  <h6 class="mb-0 fw-bold">Jonas</h6>
+                  <small class="text-muted">2024-09-14</small>
+                </div>
+                <img
+                  src="assets/Google.png"
+                  class="ms-auto"
+                  width="20"
+                  alt="Google"
+                  loading="lazy"
+                />
+              </div>
+              <div class="text-warning mb-2">★★★★★</div>
+              <p class="text-muted small">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam,
+              </p>
+              <a href="#" class="small">Read more</a>
+            </div>
+          </div>
+          <!-- Review 4 -->
+          <div class="review-item">
+            <div class="bg-white p-4 rounded shadow-sm h-100 position-relative">
+              <div class="d-flex align-items-center mb-2">
+                <div
+                  class="avatar bg-success text-white fw-bold me-3 d-flex align-items-center justify-content-center"
+                  style="width: 32px; height: 32px; border-radius: 50%"
+                >
+                  B
+                </div>
+                <div>
+                  <h6 class="mb-0 fw-bold">Brandon Johnson</h6>
+                  <small class="text-muted">2024-08-30</small>
+                </div>
+                <img
+                  src="assets/Google.png"
+                  class="ms-auto"
+                  width="20"
+                  alt="Google"
+                  loading="lazy"
+                />
+              </div>
+              <div class="text-warning mb-2">★★★★★</div>
+              <p class="text-muted small">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam,
+              </p>
+              <a href="#" class="small">Read more</a>
+            </div>
+          </div>
+          <!-- Review 5 -->
+          <div class="review-item">
+            <div class="bg-white p-4 rounded shadow-sm h-100 position-relative">
+              <div class="d-flex align-items-center mb-2">
+                <div
+                  class="avatar bg-danger text-white fw-bold me-3 d-flex align-items-center justify-content-center"
+                  style="width: 32px; height: 32px; border-radius: 50%"
+                >
+                  D
+                </div>
+                <div>
+                  <h6 class="mb-0 fw-bold">Deasal Conner</h6>
+                  <small class="text-muted">2024-08-18</small>
+                </div>
+                <img
+                  src="assets/Google.png"
+                  class="ms-auto"
+                  width="20"
+                  alt="Google"
+                  loading="lazy"
+                />
+              </div>
+              <div class="text-warning mb-2">★★★★★</div>
+              <p class="text-muted small">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam,
+              </p>
+              <a href="#" class="small">Read more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter signup section -->
+    <section
+      class="newsletter-section py-5 text-white"
+      style="background-color: #e70033"
+    >
+      <div class="container">
+        <div class="row align-items-center justify-content-between">
+          <div class="col-md-4 mb-4 mb-md-0">
+            <h3 class="fw-bold mb-0">JOIN OUR <br />NEWSLETTER</h3>
+          </div>
+          <div class="col-md-8">
+            <form class="d-flex align-items-center newsletter-form">
+              <input
+                type="email"
+                class="form-control bg-transparent border-0 border-bottom text-white"
+                placeholder="name@domain.com"
+              />
+              <button type="submit" class="btn btn-light ms-3 px-4 fw-bold">
+                SUBMIT
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pre-footer with dealership information, hours, and quick links -->
+    <section class="pre-footer">
+      <div class="container-fluid px-0">
+        <div class="row g-0">
+          <!-- Left column - dealership info and hours -->
+          <div class="col-md-6 bg-dark text-white p-5">
+            <div class="row">
+              <!-- Dealership information -->
+              <div class="pre-footer-logo col-12 col-md-6">
+                <i class="fa-solid fa-image fa-2x"></i>
+                <span class="logo-text fs-3"
+                  >DEALER LOGO
+                  <hr
+                /></span>
+                <h6 class="fw-bold mt-2">DEALER LOGO</h6>
+                <p class="mb-1">17979 NE Glisan St,<br />Portland, OR 97230</p>
+                <a
+                  class="footer-phone fw-bold fs-5 text-white d-inline-flex align-items-center"
+                  >503.000.000
+                  <i class="fas fa-phone-alt ms-2 phone-icon"></i>
+                </a>
+                <hr
+                  class="border-danger opacity-50 my-3"
+                  style="width: 280px; border-top-width: 2px"
+                />
+                <p class="mb-1">
+                  <i class="fas fa-map-marker-alt me-2 text-danger"></i>
+                  <a href="#" class="text-white text-decoration-none"
+                    >Map & Hours</a
+                  >
+                </p>
+                <p>
+                  <i class="fas fa-envelope me-2 text-danger"></i>
+                  <a href="#" class="text-white text-decoration-none"
+                    >Contact Us</a
+                  >
+                </p>
+              </div>
+
+              <!-- Business hours -->
+              <div class="col-12 col-md-6">
+                <h6 class="fw-bold text-uppercase mb-3">Sales Hours</h6>
+                <ul class="hours-list list-unstyled small mb-4">
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Monday</span
+                    ><span class="time">Closed</span>
+                  </li>
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Tuesday</span
+                    ><span class="time">8:30 AM – 5:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Wednesday</span
+                    ><span class="time">8:30 AM – 5:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Thursday</span
+                    ><span class="time">8:30 AM – 5:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Friday</span
+                    ><span class="time">8:30 AM – 5:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Saturday</span
+                    ><span class="time">8:30 AM – 4:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between">
+                    <span class="day fw-bold text-uppercase">Sunday</span
+                    ><span class="time">Closed</span>
+                  </li>
+                </ul>
+
+                <h6 class="fw-bold text-uppercase mb-3">Service Hours</h6>
+                <ul class="hours-list list-unstyled small mb-0">
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Monday</span
+                    ><span class="time">Closed</span>
+                  </li>
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Tuesday</span
+                    ><span class="time">8:30 AM – 5:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Wednesday</span
+                    ><span class="time">8:30 AM – 5:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Thursday</span
+                    ><span class="time">8:30 AM – 5:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Friday</span
+                    ><span class="time">8:30 AM – 5:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between mb-2">
+                    <span class="day fw-bold text-uppercase">Saturday</span
+                    ><span class="time">8:30 AM – 4:00 PM</span>
+                  </li>
+                  <li class="d-flex justify-content-between">
+                    <span class="day fw-bold text-uppercase">Sunday</span
+                    ><span class="time">Closed</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right column - quick links and social media -->
+          <div class="col-md-6 bg-white text-dark p-5">
+            <div class="row">
+              <div class="col-md-4 mb-4">
+                <h6 class="fw-bold text-danger text-uppercase">Quick Links</h6>
+                <ul class="list-unstyled small">
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >New Bikes</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Pre-Owned</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Financing</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Get a Quote</a
+                    >
+                  </li>
+                </ul>
+              </div>
+              <div class="col-md-4 mb-4">
+                <h6 class="fw-bold text-danger text-uppercase">
+                  Service Dept.
+                </h6>
+                <ul class="list-unstyled small">
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Service Appointment</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Order Parts</a
+                    >
+                  </li>
+                </ul>
+              </div>
+              <div class="col-md-4 mb-4">
+                <h6 class="fw-bold text-danger text-uppercase">Dealer Info</h6>
+                <ul class="list-unstyled small">
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >About Us</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Location & Directions</a
+                    >
+                  </li>
+                  <li>
+                    <a href="#" class="text-dark text-decoration-none"
+                      >Contact Us</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <hr class="mt-4 mb-3" />
+            <div class="social-icons mb-0 d-flex gap-3">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-instagram"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer with copyright, legal links, and branding -->
+    <footer class="footer-box bg-dark text-white small pt-3 pb-4">
+      <div class="container-fluid footer-container px-6">
+        <div class="footer-credits mb-2">
+          <p class="w-100">
+            &copy; 2025 Triumph of Anytown. All Rights Reserved. (503) 000–000
+          </p>
+        </div>
+        <div class="footer-links mb-3">
+          <div class="d-flex justify-content-end align-items-center">
+            <a href="#" class="text-white text-decoration-none">Privacy</a>
+            <div
+              class="vr thick mx-3"
+              style="width: 3px; height: 1.25rem; background-color: #df203a"
+            ></div>
+            <a href="#" class="text-white text-decoration-none">Site Map</a>
+          </div>
+        </div>
+        <div class="footer-logo mb-3 w-100">
+          <img
+            src="assets/pixelmotion.png"
+            alt="Triumph of Anytown Logo"
+            height="50"
+            loading="lazy"
+          />
+        </div>
+        <div class="footer-disclaimer mt-2 p-3 text-center text-white small">
+          While great effort is made to ensure the accuracy of the information
+          on this site, errors can occur. Please verify all pricing information
+          with a customer service representative. This is easily done by calling
+          us or visiting us at the dealership.
+        </div>
+      </div>
+    </footer>
+
+    <!-- External JavaScript libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+    <script src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  </body>
+</html>
