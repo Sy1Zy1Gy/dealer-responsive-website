@@ -72,7 +72,7 @@ button {
 .location-link:hover,
 .value-trade-link:hover {
   transform: scale(1.05);
-  color: var(--dark-red);
+  color: var(--primary-red);
 }
 
 /* Social media links */
@@ -110,11 +110,11 @@ button {
 
 .value-trade-link:hover {
   transform: scale(1.05);
-  color: var(--dark-red);
+  color: var(--primary-red);
 }
 
 .value-trade-link:hover img {
-  transform: rotate(30deg);
+  transform: scale(1.05);
 }
 
 /* Navigation bar */
