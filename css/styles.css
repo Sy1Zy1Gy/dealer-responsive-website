@@ -1,6 +1,13 @@
 /* External font imports */
 @import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&family=Teko&display=swap");
 
+/* Global styles and utilities */
+
+/* Common utility classes */
+.mb-1 {
+  margin-bottom: 1rem !important;
+}
+
 /* CSS custom properties */
 :root {
   /* Layout and spacing */
@@ -68,7 +75,6 @@ button {
   color: var(--dark-red);
 }
 
-
 /* Social media links */
 .social-media-links a {
   display: inline-block;
@@ -104,7 +110,7 @@ button {
 
 .value-trade-link:hover {
   transform: scale(1.05);
-  color: var(--dark-);
+  color: var(--dark-red);
 }
 
 .value-trade-link:hover img {
@@ -200,7 +206,7 @@ button {
   background-image: url("data:image/svg+xml;charset=utf8,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba(0,0,0,0.8)' stroke-width='2' stroke-linecap='round' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
 }
 
-/* Hero section */
+/* Hero section - Main landing area with background image and search functionality */
 .hero-section {
   background: url("../assets/hero.png") center/cover no-repeat;
   min-height: 35vh;
@@ -277,9 +283,7 @@ button {
 }
 
 /* Hero button styles - consolidated */
-.hero-buttons .btn,
-.btn-preowned,
-.btn-specials {
+.hero-buttons .btn {
   background-color: rgba(255, 255, 255, 0.2);
   color: var(--white);
   border: 0;
@@ -289,22 +293,6 @@ button {
 .hero-buttons .btn:hover {
   color: var(--white);
   background-color: var(--primary-red);
-}
-
-.btn-preowned:hover,
-.btn-specials:hover {
-  background-color: rgba(255, 255, 255, 0.4);
-}
-
-.btn-shopnew {
-  background-color: var(--primary-red);
-  color: var(--white);
-  border: none;
-  transition: var(--transition-fast);
-}
-
-.btn-shopnew:hover {
-  background-color: var(--primary-red-hover);
 }
 
 /* Special action buttons with background patterns */
@@ -492,20 +480,22 @@ button {
   color: #e70033;
 }
 
-/* Featured vehicles carousel section */
-.carousel {
-  padding: 2rem 0;
-}
-
+/* Featured vehicles section */
 .vehicle-slide {
   padding: 1.5rem;
-  margin: 0 auto;
   border-radius: 16px;
   background: #ffffff;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   position: relative;
-  max-width: 400px;
   box-sizing: border-box;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin: 0 auto;
+  max-width: 400px;
+}
+
+.vehicle-slide:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 .vehicle-slide img {
@@ -540,91 +530,118 @@ button {
 }
 
 /* Bootstrap carousel customization */
+.carousel {
+  padding: 2rem 0;
+}
+
 .carousel-indicators {
-  margin-bottom: -2rem;
+  position: static !important;
+  justify-content: center !important;
+  padding: 1rem 0 0 0 !important;
+  margin: 0 !important;
+  bottom: auto !important;
+  gap: 0.5rem;
 }
 
 .carousel-indicators button {
-  background-color: var(--border-gray);
-  opacity: 0.6;
-  transition: var(--transition-fast);
+  width: 12px !important;
+  height: 12px !important;
+  border-radius: 50% !important;
+  background-color: #000000 !important;
+  opacity: 0.4;
+  transition: all 0.3s ease;
+  border: none !important;
+  margin: 0 4px;
+  text-indent: 0;
+  background-clip: padding-box !important;
 }
 
 .carousel-indicators button.active {
-  background-color: var(--primary-red);
-  opacity: 1;
+  opacity: 1 !important;
+  transform: scale(1.2);
+  background-color: #000000 !important;
+  border-radius: 50% !important;
 }
 
-.carousel-control-prev,
-.carousel-control-next {
-  width: 50px;
-  height: 50px;
-  background: var(--white);
-  border: 2px solid var(--border-gray);
-  border-radius: 50%;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  top: 50%;
-  transform: translateY(-50%);
-  opacity: 1;
-  transition: var(--transition-fast);
+.carousel-indicators button:hover {
+  opacity: 0.8 !important;
+  transform: scale(1.1);
+  background-color: #000000 !important;
+  border-radius: 50% !important;
 }
 
-.carousel-control-prev:hover,
-.carousel-control-next:hover {
-  background: var(--primary-red);
-  border-color: var(--primary-red);
-  opacity: 1;
-}
-
-.carousel-control-prev-icon,
-.carousel-control-next-icon {
-  filter: invert(1);
-  transition: var(--transition-fast);
-}
-
-.carousel-control-prev:hover .carousel-control-prev-icon,
-.carousel-control-next:hover .carousel-control-next-icon {
-  filter: none;
-}
-
-.carousel-control-prev {
-  left: -25px;
-}
-
-.carousel-control-next {
-  right: -25px;
-}
-
-/* Responsive adjustments for carousel */
-@media (max-width: 768px) {
-  .carousel-control-prev,
-  .carousel-control-next {
-    width: 40px;
-    height: 40px;
+/* Responsive indicator sizing */
+@media (max-width: 575px) {
+  .carousel-indicators {
+    margin-top: 1.5rem;
+    gap: 0.3rem;
   }
-
-  .carousel-control-prev {
-    left: -20px;
-  }
-
-  .carousel-control-next {
-    right: -20px;
-  }
-
-  .vehicle-slide {
-    padding: 1rem;
-    max-width: 350px;
+  
+  .carousel-indicators button {
+    width: 10px !important;
+    height: 10px !important;
+    margin: 0 3px;
+    border-radius: 50% !important;
   }
 }
 
-@media (max-width: 576px) {
-  .carousel-control-prev,
-  .carousel-control-next {
-    display: none;
+@media (min-width: 992px) {
+  .carousel-indicators button {
+    width: 14px !important;
+    height: 14px !important;
+    margin: 0 5px;
+    border-radius: 50% !important;
   }
+}
 
+/* Removed custom indicators - using unified carousel approach */
+
+
+
+/* Featured Vehicles Carousel Responsive Styling */
+.featured-vehicles-carousel {
+  position: relative;
+}
+
+.vehicle-slide {
+  padding: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.vehicle-slide:hover {
+  transform: translateY(-5px);
+}
+
+/* Responsive breakpoints for vehicle display */
+@media (max-width: 575px) {
+  /* Mobile: 1 vehicle per slide */
   .vehicle-slide {
     max-width: 300px;
+    margin: 0 auto;
+  }
+
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  /* Small tablets: 2 vehicles per slide */
+  .vehicle-slide {
+    max-width: 280px;
+  }
+  
+
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  /* Tablets: 3 vehicles per slide */
+  .vehicle-slide {
+    max-width: 250px;
+  }
+}
+
+@media (min-width: 992px) {
+  /* Desktop: 4 vehicles per slide */
+  .vehicle-slide {
+    max-width: 280px;
   }
 }
 
@@ -661,38 +678,119 @@ button {
   margin-bottom: 10px;
 }
 
-/* Team slider navigation dots */
-.team-slider .slick-dots {
-  margin-top: 1rem;
-}
-
-.team-slider .slick-dots li button:before {
-  font-size: 5px;
-  color: #5e5e5e;
-  opacity: 1;
-  transition: var(--transition-fast);
-}
-
-.team-slider .slick-dots li.slick-active button:before {
-  color: #d9d9d9;
-}
-
 /* About section */
 .about-section {
   display: flex;
   min-height: 50vh;
 }
 
-.team-icon {
-  width: 100px;
-  height: 100px;
-  background-color: #ffffff;
-  border-radius: 50%;
+/* Team slider container */
+.team-slider-container {
+  max-width: 500px;
+  margin: 0 auto;
 }
 
-.team-icon i {
-  font-size: 40px;
-  color: #6c757d;
+/* Team slider styling */
+.team-slider {
+  position: relative;
+}
+
+.team-slider .slick-track {
+  display: flex;
+  align-items: center;
+}
+
+.team-slider .slick-slide {
+  padding: 0 10px;
+}
+
+/* Individual team member circles */
+.team-member-circle {
+  width: 120px;
+  height: 120px;
+  background-color: #e8e8e8;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  transition: var(--transition-medium);
+}
+
+.team-member-circle:hover {
+  transform: scale(1.05);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Team slider navigation arrows - Circular buttons with Font Awesome icons */
+.team-slider .slick-prev,
+.team-slider .slick-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border: none;
+  border-radius: 50%;
+  font-size: 0; /* Hide default text */
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.team-slider .slick-prev:before,
+.team-slider .slick-next:before {
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+  font-size: 16px;
+  color: #333;
+  opacity: 1;
+}
+
+.team-slider .slick-prev {
+  left: -20px;
+}
+
+.team-slider .slick-prev:before {
+  content: '\f053';
+}
+
+.team-slider .slick-next {
+  right: -20px;
+}
+
+.team-slider .slick-next:before {
+  content: '\f054';
+}
+
+.team-slider .slick-prev:hover,
+.team-slider .slick-next:hover {
+  background-color: rgba(255, 255, 255, 1);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Staff text styling */
+.staff-text {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #666;
+  text-align: center;
+  margin-bottom: 0.3rem;
+  letter-spacing: 0.5px;
+}
+
+/* Staff icon styling */
+.staff-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.staff-icon i {
+  font-size: 2.5rem;
+  color: #999;
 }
 
 /* About section overlay for text readability */
@@ -1095,29 +1193,29 @@ button {
   }
 }
 
-/* Hero section button layout for tablets and up */
+/* Hero section button layout for tablets and up - Equal width buttons in single row */
 @media (min-width: 768px) {
   .hero-buttons {
     flex-wrap: nowrap;
   }
 
   .hero-buttons .btn {
-    flex: 1 0 0;
+    flex: 1 0 0; /* Equal flex distribution */
   }
 }
 
-/* Mobile hero buttons layout */
+/* Mobile hero buttons layout - Two buttons per row, specials button full width */
 @media (max-width: 767.98px) {
   .hero-buttons button:nth-child(1),
   .hero-buttons button:nth-child(2) {
-    flex: 1 0 calc(50% - 0.5rem);
+    flex: 1 0 calc(50% - 0.5rem); /* Two buttons side by side with gap */
   }
 
   .hero-buttons .specials {
-    flex: 1 0 100%;
-    margin-bottom: 1rem;
+    flex: 1 0 100%; /* Full width for specials button */
   }
 
+  /* Hide desktop navigation on mobile */
   .header-top,
   .custom-navbar {
     display: none !important;
@@ -1188,9 +1286,7 @@ button {
     max-width: 100% !important;
   }
 
-  .newsletter-section .col-md-4 {
-    margin-bottom: 1rem !important;
-  }
+
 
   .newsletter-section .col-md-8 .newsletter-form {
     width: 100% !important;
@@ -1239,7 +1335,6 @@ button {
 
   .newsletter-form input.form-control {
     width: 100% !important;
-    margin-bottom: 1rem !important;
   }
 
   .newsletter-form button {
@@ -1389,20 +1484,74 @@ button {
     padding: 1.5rem 1rem !important;
   }
 
-  .team-slider .slick-prev {
-    left: -5% !important;
-    top: 50% !important;
-    transform: translateY(-50%) !important;
-    z-index: 2;
-  }
+  /* Team slider responsive adjustments */
+   .team-slider-container {
+     max-width: 350px;
+   }
 
-  .team-slider .slick-next {
-    right: -5% !important;
-    top: 50% !important;
-    transform: translateY(-50%) !important;
-    z-index: 2;
-  }
+   .team-member-circle {
+     width: 90px;
+     height: 90px;
+   }
+
+   .team-slider .slick-prev {
+     left: -20px;
+   }
+
+   .team-slider .slick-next {
+     right: -20px;
+   }
 }
+
+/* Extra small devices */
+ @media (max-width: 480px) {
+   .team-slider-container {
+     max-width: 220px;
+   }
+
+   .team-member-circle {
+     width: 85px;
+     height: 85px;
+   }
+
+   .staff-text {
+      font-size: 0.6rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .staff-icon i {
+      font-size: 1.7rem;
+    }
+
+   .team-slider .slick-prev,
+   .team-slider .slick-next {
+     width: 30px;
+     height: 30px;
+   }
+
+   .team-slider .slick-prev:before,
+   .team-slider .slick-next:before {
+     font-size: 12px;
+   }
+
+   .team-slider .slick-prev {
+     left: -25px;
+   }
+
+   .team-slider .slick-next {
+     right: -25px;
+   }
+ }
+
+   .staff-text {
+      font-size: 0.65rem;
+    }
+
+    .staff-icon i {
+      font-size: 2rem;
+    }
+
+
 
 /* Small mobile devices - button adjustments */
 @media (max-width: 576px) {

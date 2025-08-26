@@ -37,8 +37,27 @@ $(function () {
     team: {
       ...SLIDER_CONFIG.base,
       slidesToShow: 3,
+      slidesToScroll: 3,
+      autoplay: true,
+      autoplaySpeed: 3000,
+      arrows: true,
+      dots: true,
+      infinite: true,
       responsive: [
-        { breakpoint: SLIDER_CONFIG.breakpoints.md, settings: { slidesToShow: 2 } }
+        { 
+          breakpoint: SLIDER_CONFIG.breakpoints.md, 
+          settings: { 
+            slidesToShow: 2,
+            slidesToScroll: 2
+          } 
+        },
+        { 
+          breakpoint: SLIDER_CONFIG.breakpoints.sm, 
+          settings: { 
+            slidesToShow: 2,
+            slidesToScroll: 2
+          } 
+        }
       ]
     }
   };

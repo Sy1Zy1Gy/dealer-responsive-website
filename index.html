@@ -485,99 +485,337 @@
         <div class="text-center mb-5">
           <h2 class="fw-bold">FEATURED VEHICLES</h2>
         </div>
-        <!-- Vehicle grid for desktop -->
-        <div class="d-none d-md-block">
-          <div class="row">
-            <!-- Vehicle cards -->
-            <div class="col-md-3">
-              <div class="vehicle-card text-center">
-                <img
-                  src="assets/bike1.png"
-                  class="img-fluid mb-3"
-                  alt="Used 2018 Triumph STREET TRIPLE R"
-                  loading="lazy"
-                />
-                <p class="small text-muted mb-1">
-                  <strong>Used 2018 Triumph STREET TRIPLE R</strong>
-                </p>
-                <p class="mb-1">Price: $6,895</p>
-                <p class="mb-3">Stock#: TCR297B</p>
-                <a href="#" class="btn btn-view-details"
-                  ><i class="fas fa-info-circle"></i> View Details</a
-                >
-              </div>
-            </div>
-            <div class="col-md-3">
-              <div class="vehicle-card text-center">
-                <img
-                  src="assets/bike2.png"
-                  class="img-fluid mb-3"
-                  alt="New 2024 Triumph STREET TRIPLE R"
-                  loading="lazy"
-                />
-                <p class="small text-muted mb-1">
-                  <strong>New 2024 Triumph STREET TRIPLE R</strong>
-                </p>
-                <p class="mb-1">Price: $9,445</p>
-                <p class="mb-3">Stock#: TCR271</p>
-                <a href="#" class="btn btn-view-details"
-                  ><i class="fas fa-info-circle"></i> View Details</a
-                >
-              </div>
-            </div>
-            <div class="col-md-3">
-              <div class="vehicle-card text-center">
-                <img
-                  src="assets/bike3.png"
-                  class="img-fluid mb-3"
-                  alt="New 2024 Triumph STREET TRIPLE R"
-                  loading="lazy"
-                />
-                <p class="small text-muted mb-1">
-                  <strong>New 2024 Triumph STREET TRIPLE R</strong>
-                </p>
-                <p class="mb-1">Price: $8,695</p>
-                <p class="mb-3">Stock#: TCR270</p>
-                <a href="#" class="btn btn-view-details"
-                  ><i class="fas fa-info-circle"></i> View Details</a
-                >
-              </div>
-            </div>
-            <div class="col-md-3">
-              <div class="vehicle-card text-center">
-                <img
-                  src="assets/bike4.png"
-                  class="img-fluid mb-3"
-                  alt="New 2024 Triumph STREET TRIPLE R"
-                  loading="lazy"
-                />
-                <p class="small text-muted mb-1">
-                  <strong>New 2024 Triumph STREET TRIPLE R</strong>
-                </p>
-                <p class="mb-1">Price: $9,695</p>
-                <p class="mb-3">Stock#: TCR277</p>
-                <a href="#" class="btn btn-view-details"
-                  ><i class="fas fa-info-circle"></i> View Details</a
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Vehicle carousel for mobile/tablet -->
-        <div class="d-md-none">
+        
+        <!-- Unified responsive carousel -->
+        <div class="featured-vehicles-carousel">
           <div
             id="vehiclesCarousel"
             class="carousel slide"
             data-bs-ride="carousel"
+            data-bs-interval="4000"
           >
+            <!-- Carousel inner -->
+            <div class="carousel-inner">
+              <!-- First slide -->
+              <div class="carousel-item active">
+                <div class="row g-3 justify-content-center">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike1.png"
+                        class="img-fluid mb-3"
+                        alt="Used 2018 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>Used 2018 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $6,895</p>
+                      <p class="mb-3">Stock#: TCR297B</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-sm-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike2.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $9,445</p>
+                      <p class="mb-3">Stock#: TCR271</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-md-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike3.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $8,695</p>
+                      <p class="mb-3">Stock#: TCR270</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-lg-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike4.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $9,695</p>
+                      <p class="mb-3">Stock#: TCR277</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Second slide -->
+              <div class="carousel-item">
+                <div class="row g-3 justify-content-center">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike2.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $9,445</p>
+                      <p class="mb-3">Stock#: TCR271</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-sm-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike3.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $8,695</p>
+                      <p class="mb-3">Stock#: TCR270</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-md-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike4.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $9,695</p>
+                      <p class="mb-3">Stock#: TCR277</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-lg-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike1.png"
+                        class="img-fluid mb-3"
+                        alt="Used 2018 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>Used 2018 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $6,895</p>
+                      <p class="mb-3">Stock#: TCR297B</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Third slide -->
+              <div class="carousel-item">
+                <div class="row g-3 justify-content-center">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike3.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $8,695</p>
+                      <p class="mb-3">Stock#: TCR270</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-sm-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike4.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $9,695</p>
+                      <p class="mb-3">Stock#: TCR277</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-md-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike1.png"
+                        class="img-fluid mb-3"
+                        alt="Used 2018 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>Used 2018 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $6,895</p>
+                      <p class="mb-3">Stock#: TCR297B</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-lg-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike2.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $9,445</p>
+                      <p class="mb-3">Stock#: TCR271</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Fourth slide -->
+              <div class="carousel-item">
+                <div class="row g-3 justify-content-center">
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike4.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $9,695</p>
+                      <p class="mb-3">Stock#: TCR277</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-sm-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike1.png"
+                        class="img-fluid mb-3"
+                        alt="Used 2018 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>Used 2018 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $6,895</p>
+                      <p class="mb-3">Stock#: TCR297B</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-md-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike2.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $9,445</p>
+                      <p class="mb-3">Stock#: TCR271</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-none d-lg-block">
+                    <div class="vehicle-slide text-center">
+                      <img
+                        src="assets/bike3.png"
+                        class="img-fluid mb-3"
+                        alt="New 2024 Triumph STREET TRIPLE R"
+                        loading="lazy"
+                      />
+                      <p class="small text-muted mb-1">
+                        <strong>New 2024 Triumph<br />STREET TRIPLE R</strong>
+                      </p>
+                      <p class="mb-1">Price: $8,695</p>
+                      <p class="mb-3">Stock#: TCR270</p>
+                      <a href="#" class="btn btn-view-details"
+                        ><i class="fas fa-info-circle"></i> View Details</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             <!-- Carousel indicators -->
             <div class="carousel-indicators">
               <button
                 type="button"
                 data-bs-target="#vehiclesCarousel"
                 data-bs-slide-to="0"
-                class="active"
+                class="active rounded-circle"
                 aria-current="true"
                 aria-label="Slide 1"
               ></button>
@@ -585,130 +823,26 @@
                 type="button"
                 data-bs-target="#vehiclesCarousel"
                 data-bs-slide-to="1"
+                class="rounded-circle"
                 aria-label="Slide 2"
               ></button>
               <button
                 type="button"
                 data-bs-target="#vehiclesCarousel"
                 data-bs-slide-to="2"
+                class="rounded-circle"
                 aria-label="Slide 3"
               ></button>
               <button
                 type="button"
                 data-bs-target="#vehiclesCarousel"
                 data-bs-slide-to="3"
+                class="rounded-circle"
                 aria-label="Slide 4"
               ></button>
             </div>
 
-            <!-- Carousel inner content -->
-            <div class="carousel-inner">
-              <!-- First vehicle slide -->
-              <div class="carousel-item active">
-                <div class="vehicle-slide text-center">
-                  <img
-                    src="assets/bike1.png"
-                    class="img-fluid mb-3"
-                    alt="Used 2018 Triumph STREET TRIPLE R"
-                    loading="lazy"
-                  />
-                  <p class="small text-muted mb-1">
-                    Used 2018 Triumph<br />STREET TRIPLE R
-                  </p>
-                  <p class="mb-1">Price: <strong>$6,895</strong></p>
-                  <p class="mb-3">Stock#: <strong>TCR297B</strong></p>
-                  <a href="#" class="btn btn-view-details"
-                    ><i class="fas fa-info-circle"></i> View Details</a
-                  >
-                </div>
-              </div>
 
-              <!-- Second vehicle slide -->
-              <div class="carousel-item">
-                <div class="vehicle-slide text-center">
-                  <img
-                    src="assets/bike2.png"
-                    class="img-fluid mb-3"
-                    alt="New 2024 Triumph STREET TRIPLE R"
-                    loading="lazy"
-                  />
-                  <p class="small text-muted mb-1">
-                    New 2024 Triumph<br />STREET TRIPLE R
-                  </p>
-                  <p class="mb-1">Price: <strong>$9,445</strong></p>
-                  <p class="mb-3">Stock#: <strong>TCR271</strong></p>
-                  <a href="#" class="btn btn-view-details"
-                    ><i class="fas fa-info-circle"></i> View Details</a
-                  >
-                </div>
-              </div>
-
-              <!-- Third vehicle slide -->
-              <div class="carousel-item">
-                <div class="vehicle-slide text-center">
-                  <img
-                    src="assets/bike3.png"
-                    class="img-fluid mb-3"
-                    alt="New 2024 Triumph STREET TRIPLE R"
-                    loading="lazy"
-                  />
-                  <p class="small text-muted mb-1">
-                    New 2024 Triumph<br />STREET TRIPLE R
-                  </p>
-                  <p class="mb-1">Price: <strong>$8,695</strong></p>
-                  <p class="mb-3">Stock#: <strong>TCR270</strong></p>
-                  <a href="#" class="btn btn-view-details"
-                    ><i class="fas fa-info-circle"></i> View Details</a
-                  >
-                </div>
-              </div>
-
-              <!-- Fourth vehicle slide -->
-              <div class="carousel-item">
-                <div class="vehicle-slide text-center">
-                  <img
-                    src="assets/bike4.png"
-                    class="img-fluid mb-3"
-                    alt="New 2024 Triumph STREET TRIPLE R"
-                    loading="lazy"
-                  />
-                  <p class="small text-muted mb-1">
-                    New 2024 Triumph<br />STREET TRIPLE R
-                  </p>
-                  <p class="mb-1">Price: <strong>$9,695</strong></p>
-                  <p class="mb-3">Stock#: <strong>TCR277</strong></p>
-                  <a href="#" class="btn btn-view-details"
-                    ><i class="fas fa-info-circle"></i> View Details</a
-                  >
-                </div>
-              </div>
-            </div>
-
-            <!-- Carousel controls -->
-            <button
-              class="carousel-control-prev"
-              type="button"
-              data-bs-target="#vehiclesCarousel"
-              data-bs-slide="prev"
-            >
-              <span
-                class="carousel-control-prev-icon"
-                aria-hidden="true"
-              ></span>
-              <span class="visually-hidden">Previous</span>
-            </button>
-            <button
-              class="carousel-control-next"
-              type="button"
-              data-bs-target="#vehiclesCarousel"
-              data-bs-slide="next"
-            >
-              <span
-                class="carousel-control-next-icon"
-                aria-hidden="true"
-              ></span>
-              <span class="visually-hidden">Next</span>
-            </button>
           </div>
         </div>
       </div>
@@ -725,48 +859,55 @@
             >
           </div>
           <div class="col-md-6">
-            <div class="team-slider">
-              <!-- Team member icons -->
-              <div class="team-slide">
-                <div
-                  class="team-icon d-flex align-items-center justify-content-center"
-                >
-                  <i class="fas fa-user"></i>
+            <div class="team-slider-container">
+              <div class="team-slider">
+                <div class="team-slide">
+                  <div class="team-member-circle">
+                    <div class="staff-text">STAFF IMAGE</div>
+                    <div class="staff-icon">
+                      <i class="fas fa-image"></i>
+                    </div>
+                  </div>
                 </div>
-              </div>
-              <div class="team-slide">
-                <div
-                  class="team-icon d-flex align-items-center justify-content-center"
-                >
-                  <i class="fas fa-user"></i>
+                <div class="team-slide">
+                  <div class="team-member-circle">
+                    <div class="staff-text">STAFF IMAGE</div>
+                    <div class="staff-icon">
+                      <i class="fas fa-image"></i>
+                    </div>
+                  </div>
                 </div>
-              </div>
-              <div class="team-slide">
-                <div
-                  class="team-icon d-flex align-items-center justify-content-center"
-                >
-                  <i class="fas fa-user"></i>
+                <div class="team-slide">
+                  <div class="team-member-circle">
+                    <div class="staff-text">STAFF IMAGE</div>
+                    <div class="staff-icon">
+                      <i class="fas fa-image"></i>
+                    </div>
+                  </div>
                 </div>
-              </div>
-              <div class="team-slide">
-                <div
-                  class="team-icon d-flex align-items-center justify-content-center"
-                >
-                  <i class="fas fa-user"></i>
+                <div class="team-slide">
+                  <div class="team-member-circle">
+                    <div class="staff-text">STAFF IMAGE</div>
+                    <div class="staff-icon">
+                      <i class="fas fa-image"></i>
+                    </div>
+                  </div>
                 </div>
-              </div>
-              <div class="team-slide">
-                <div
-                  class="team-icon d-flex align-items-center justify-content-center"
-                >
-                  <i class="fas fa-user"></i>
+                <div class="team-slide">
+                  <div class="team-member-circle">
+                    <div class="staff-text">STAFF IMAGE</div>
+                    <div class="staff-icon">
+                      <i class="fas fa-image"></i>
+                    </div>
+                  </div>
                 </div>
-              </div>
-              <div class="team-slide">
-                <div
-                  class="team-icon d-flex align-items-center justify-content-center"
-                >
-                  <i class="fas fa-user"></i>
+                <div class="team-slide">
+                  <div class="team-member-circle">
+                    <div class="staff-text">STAFF IMAGE</div>
+                    <div class="staff-icon">
+                      <i class="fas fa-image"></i>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
